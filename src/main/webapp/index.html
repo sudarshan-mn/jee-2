@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #8E2DE2, #4A00E0);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    form {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 40px;
+        width: 380px;
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        color: #fff;
+        text-align: center;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: scale(0.9);}
+        to {opacity: 1; transform: scale(1);}
+    }
+
+    h2 {
+        margin-bottom: 25px;
+        color: #fff;
+        letter-spacing: 1px;
+        font-size: 26px;
+    }
+
+    label {
+        display: block;
+        text-align: left;
+        margin: 10px 0 5px 5px;
+        font-weight: 500;
+        color: #e0e0e0;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"] {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        font-size: 15px;
+        transition: 0.3s;
+    }
+
+    input::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    input:focus {
+        background: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 0 10px #a29bfe;
+    }
+
+    input[type="submit"] {
+        background: linear-gradient(90deg, #ff6a00, #ee0979);
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 8px;
+        font-size: 16px;
+        margin-top: 15px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: all 0.4s ease;
+        letter-spacing: 1px;
+    }
+
+    input[type="submit"]:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 15px #ff6a00;
+    }
+
+    form:hover {
+        box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+        transition: 0.5s;
+    }
+</style>
+</head>
+<body>
+
+<form action="registerServlet">
+    <h2>✨ Register Form ✨</h2>
+
+    <label>Username</label>
+    <input type="text" name="username" placeholder="Enter your username"><br>
+
+    <label>Email</label>
+    <input type="email" name="email" placeholder="Enter your email"><br>
+
+    <label>Password</label>
+    <input type="password" name="password" placeholder="Enter your password"><br>
+
+    <label>Phonenumber</label>
+    <input type="number" name="phonenumber" placeholder="Enter your number"><br>
+
+    <label>Addres</label>
+    <input type="text" name="addres" placeholder="Enter your address"><br>
+
+    <input type="submit" value="Register">
+</form>
+
+</body>
+</html>
