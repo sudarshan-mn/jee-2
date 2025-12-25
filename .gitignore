@@ -1,0 +1,13 @@
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Compiled output
+*.class
+build/
+target/
+
+# Libraries
+*.jar
+src/main/webapp/WEB-INF/lib/
